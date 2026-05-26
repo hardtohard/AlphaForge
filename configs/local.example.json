@@ -1,0 +1,14 @@
+{
+  "data_mode": "live",
+  "llm": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen2.5:7b",
+    "enabled_env": "ALPHAFORGE_ENABLE_LLM=1"
+  },
+  "data_sources": {
+    "market": "Yahoo Finance chart API",
+    "fundamentals": "SEC companyfacts",
+    "fallback": "data/samples/market_snapshots.json"
+  }
+}

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AlphaForge Local</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">AF</div>
+        <div>
+          <strong>AlphaForge Local</strong>
+          <span>AI Hedge Fund Operating System</span>
+        </div>
+      </div>
+      <div class="engine-status" id="engineStatus">
+        <span class="status-dot"></span>
+        <span>本地引擎</span>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="command-surface">
+        <div class="command-row">
+          <select id="symbolSelect" aria-label="选择标的"></select>
+          <input id="queryInput" value="分析 TSLA 未来半年走势" aria-label="研究问题" />
+          <button id="runButton" type="button">
+            <span class="button-icon">&gt;</span>
+            <span>运行投委会</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="surface audit-surface">
+        <div class="section-head">
+          <h2>数据回溯</h2>
+          <span id="sourceLabel">等待数据</span>
+        </div>
+        <div class="audit-grid">
+          <article class="audit-panel">
+            <div class="panel-head">
+              <h3>行情样本</h3>
+              <span id="marketAuditLabel">--</span>
+            </div>
+            <div class="data-table" id="barTable"></div>
+          </article>
+          <article class="audit-panel">
+            <div class="panel-head">
+              <h3>财报事实</h3>
+              <span id="fundamentalAuditLabel">--</span>
+            </div>
+            <div class="data-table" id="fundamentalTable"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="layout data-layout">
+        <section class="surface">
+          <div class="section-head">
+            <h2>数据血缘</h2>
+            <span>source trace</span>
+          </div>
+          <div class="lineage-grid" id="lineageGrid"></div>
+        </section>
+
+        <section class="surface">
+          <div class="section-head">
+            <h2>审查过程</h2>
+            <span>control checks</span>
+          </div>
+          <div class="check-list" id="checkList"></div>
+        </section>
+      </section>
+
+      <section class="surface">
+        <div class="section-head">
+          <h2>数据缺口</h2>
+          <span>必须显式标记</span>
+        </div>
+        <div class="warning-list" id="warningList"></div>
+      </section>
+
+      <section class="decision-strip" id="decisionStrip">
+        <div>
+          <span class="eyebrow">Investment Committee</span>
+          <h1 id="decisionLabel">等待分析</h1>
+        </div>
+        <div class="decision-metrics">
+          <div>
+            <span>置信度</span>
+            <strong id="confidenceValue">--</strong>
+          </div>
+          <div>
+            <span>共识分</span>
+            <strong id="scoreValue">--</strong>
+          </div>
+          <div>
+            <span>标的</span>
+            <strong id="symbolValue">--</strong>
+          </div>
+          <div>
+            <span>价格</span>
+            <strong id="priceValue">--</strong>
+          </div>
+          <div>
+            <span>数据质量</span>
+            <strong id="dataQualityValue">--</strong>
+          </div>
+          <div>
+            <span>本地 LLM</span>
+            <strong id="llmValue">--</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="layout">
+        <section class="surface committee-surface">
+          <div class="section-head">
+            <h2>AI 投委会</h2>
+            <span id="asOfLabel">--</span>
+          </div>
+          <div class="agent-grid" id="agentGrid"></div>
+        </section>
+
+        <section class="surface">
+          <div class="section-head">
+            <h2>推理链</h2>
+            <span id="conflictLabel">--</span>
+          </div>
+          <div class="timeline" id="timeline"></div>
+        </section>
+      </section>
+
+      <section class="layout bottom-layout">
+        <section class="surface">
+          <div class="section-head">
+            <h2>风险热力</h2>
+            <span id="riskBudget">--</span>
+          </div>
+          <div class="risk-grid" id="riskGrid"></div>
+        </section>
+
+        <section class="surface">
+          <div class="section-head">
+            <h2>世界影响图谱</h2>
+            <span id="sectorLabel">--</span>
+          </div>
+          <div class="influence-graph" id="influenceGraph"></div>
+        </section>
+      </section>
+
+      <section class="surface report-surface">
+        <div class="section-head">
+          <h2>研究报告</h2>
+          <button class="ghost-button" id="copyButton" type="button">
+            <span class="button-icon">[]</span>
+            <span>复制</span>
+          </button>
+        </div>
+        <pre id="reportOutput"></pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

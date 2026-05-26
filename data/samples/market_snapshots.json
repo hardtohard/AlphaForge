@@ -1,0 +1,135 @@
+{
+  "AAPL": {
+    "name": "Apple Inc.",
+    "sector": "Consumer Technology",
+    "as_of": "2026-05-24 demo snapshot",
+    "price": 203.4,
+    "source": "local_demo_snapshot",
+    "metrics": {
+      "return_1m": 0.032,
+      "return_3m": 0.058,
+      "ma50_distance": 0.026,
+      "ma200_distance": 0.014,
+      "rsi14": 57.0,
+      "volume_zscore": 0.3,
+      "volatility_30d": 0.24,
+      "max_drawdown_6m": -0.14,
+      "beta": 1.07,
+      "pe_fwd": 28.5,
+      "ps": 7.1,
+      "gross_margin": 0.46,
+      "free_cash_flow_margin": 0.25,
+      "debt_to_equity": 1.42,
+      "revenue_growth_yoy": 0.045,
+      "earnings_revision_3m": 0.012,
+      "sentiment": 0.58,
+      "short_interest": 0.009,
+      "institutional_flow_20d": 0.06,
+      "correlation_spy": 0.72
+    },
+    "events": [
+      {"date": "2026-05-08", "title": "服务收入继续支撑利润率", "impact": "quality"},
+      {"date": "2026-05-17", "title": "AI 终端叙事升温", "impact": "sentiment"}
+    ]
+  },
+  "NVDA": {
+    "name": "NVIDIA Corporation",
+    "sector": "Semiconductors / AI Infrastructure",
+    "as_of": "2026-05-24 demo snapshot",
+    "price": 121.8,
+    "source": "local_demo_snapshot",
+    "metrics": {
+      "return_1m": 0.124,
+      "return_3m": 0.218,
+      "ma50_distance": 0.094,
+      "ma200_distance": 0.238,
+      "rsi14": 68.0,
+      "volume_zscore": 1.7,
+      "volatility_30d": 0.41,
+      "max_drawdown_6m": -0.21,
+      "beta": 1.76,
+      "pe_fwd": 39.2,
+      "ps": 20.4,
+      "gross_margin": 0.74,
+      "free_cash_flow_margin": 0.38,
+      "debt_to_equity": 0.22,
+      "revenue_growth_yoy": 0.56,
+      "earnings_revision_3m": 0.08,
+      "sentiment": 0.79,
+      "short_interest": 0.012,
+      "institutional_flow_20d": 0.21,
+      "correlation_spy": 0.68
+    },
+    "events": [
+      {"date": "2026-05-09", "title": "AI 数据中心需求保持强势", "impact": "growth"},
+      {"date": "2026-05-19", "title": "供应链扩产改善交付预期", "impact": "supply"}
+    ]
+  },
+  "SPY": {
+    "name": "SPDR S&P 500 ETF Trust",
+    "sector": "US Large Cap Index",
+    "as_of": "2026-05-24 demo snapshot",
+    "price": 566.2,
+    "source": "local_demo_snapshot",
+    "metrics": {
+      "return_1m": 0.018,
+      "return_3m": 0.041,
+      "ma50_distance": 0.012,
+      "ma200_distance": 0.064,
+      "rsi14": 55.0,
+      "volume_zscore": -0.1,
+      "volatility_30d": 0.16,
+      "max_drawdown_6m": -0.09,
+      "beta": 1.0,
+      "pe_fwd": 21.4,
+      "ps": 2.9,
+      "gross_margin": 0.38,
+      "free_cash_flow_margin": 0.12,
+      "debt_to_equity": 0.84,
+      "revenue_growth_yoy": 0.062,
+      "earnings_revision_3m": 0.004,
+      "sentiment": 0.54,
+      "short_interest": 0.015,
+      "institutional_flow_20d": 0.03,
+      "correlation_spy": 1.0
+    },
+    "events": [
+      {"date": "2026-05-10", "title": "指数维持温和上行", "impact": "market"},
+      {"date": "2026-05-21", "title": "市场等待利率路径确认", "impact": "macro"}
+    ]
+  },
+  "TSLA": {
+    "name": "Tesla Inc.",
+    "sector": "Electric Vehicles / Autonomy",
+    "as_of": "2026-05-24 demo snapshot",
+    "price": 188.6,
+    "source": "local_demo_snapshot",
+    "metrics": {
+      "return_1m": 0.084,
+      "return_3m": 0.112,
+      "ma50_distance": 0.052,
+      "ma200_distance": 0.118,
+      "rsi14": 63.0,
+      "volume_zscore": 1.4,
+      "volatility_30d": 0.48,
+      "max_drawdown_6m": -0.28,
+      "beta": 1.85,
+      "pe_fwd": 72.0,
+      "ps": 7.8,
+      "gross_margin": 0.18,
+      "free_cash_flow_margin": 0.06,
+      "debt_to_equity": 0.12,
+      "revenue_growth_yoy": 0.09,
+      "earnings_revision_3m": -0.03,
+      "sentiment": 0.62,
+      "short_interest": 0.035,
+      "institutional_flow_20d": 0.18,
+      "correlation_spy": 0.64
+    },
+    "events": [
+      {"date": "2026-05-07", "title": "自动驾驶叙事重新升温", "impact": "sentiment"},
+      {"date": "2026-05-18", "title": "交付和毛利率仍是主要争议", "impact": "fundamental"}
+    ]
+  }
+}
+

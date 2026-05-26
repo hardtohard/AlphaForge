@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+data/reports/*.log
+data/reports/*.pid
+data/reports/*.png
+
