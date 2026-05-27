@@ -65,6 +65,12 @@ python scripts/stop_server.py
 
 This is a research and decision-support prototype, not investment advice and not an automated trading system. Market data under `data/samples` is demo data for product validation.
 
+## License
+
+PolyForm Noncommercial License 1.0.0. Commercial use is not permitted without a separate commercial license from the author.
+
+Required Notice: Copyright (c) 2026 hardtohard (https://github.com/hardtohard)
+
 ## Project Memory
 
 - Data audit workflow: `docs/DATA_AUDIT.md`
